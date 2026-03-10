@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "\\\\iscsi\\profstud\\SlonovDA\\Desktop\\3kurs\\rpm\\laba2\\2_SOLID_Fundamentals\\SOLID_Fundamentals\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D53C506-6BEA-2757-4B3F-095E0F048798}|SOLID_Fundamentals.csproj|\\\\iscsi\\profstud\\slonovda\\desktop\\3kurs\\rpm\\laba2\\2_solid_fundamentals\\solid_fundamentals\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D53C506-6BEA-2757-4B3F-095E0F048798}|SOLID_Fundamentals.csproj|\\\\iscsi\\profstud\\slonovda\\desktop\\3kurs\\rpm\\laba2\\2_solid_fundamentals\\solid_fundamentals\\orderoperations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D53C506-6BEA-2757-4B3F-095E0F048798}|SOLID_Fundamentals.csproj|\\\\iscsi\\profstud\\slonovda\\desktop\\3kurs\\rpm\\laba2\\2_solid_fundamentals\\solid_fundamentals\\orderprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D53C506-6BEA-2757-4B3F-095E0F048798}|SOLID_Fundamentals.csproj|\\\\iscsi\\profstud\\slonovda\\desktop\\3kurs\\rpm\\laba2\\2_solid_fundamentals\\solid_fundamentals\\discountcalculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C85BDFEF-A47A-4947-8412-3522CE9675EC}|..\\Laba_2\\Laba_2.csproj|\\\\iscsi\\profstud\\slonovda\\desktop\\3kurs\\rpm\\laba2\\2_solid_fundamentals\\laba_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D53C506-6BEA-2757-4B3F-095E0F048798}|SOLID_Fundamentals.csproj|\\\\iscsi\\profstud\\slonovda\\desktop\\3kurs\\rpm\\laba2\\2_solid_fundamentals\\solid_fundamentals\\services.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Account.cs",
+              "DocumentMoniker": "\\\\iscsi\\profstud\\SlonovDA\\Desktop\\3kurs\\rpm\\laba2\\2_SOLID_Fundamentals\\SOLID_Fundamentals\\Account.cs",
+              "RelativeDocumentMoniker": "Account.cs",
+              "ToolTip": "\\\\iscsi\\profstud\\SlonovDA\\Desktop\\3kurs\\rpm\\laba2\\2_SOLID_Fundamentals\\SOLID_Fundamentals\\Account.cs",
+              "RelativeToolTip": "Account.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAUwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T12:14:15.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DiscountCalculator.cs",
+              "DocumentMoniker": "\\\\iscsi\\profstud\\SlonovDA\\Desktop\\3kurs\\rpm\\laba2\\2_SOLID_Fundamentals\\SOLID_Fundamentals\\DiscountCalculator.cs",
+              "RelativeDocumentMoniker": "DiscountCalculator.cs",
+              "ToolTip": "\\\\iscsi\\profstud\\SlonovDA\\Desktop\\3kurs\\rpm\\laba2\\2_SOLID_Fundamentals\\SOLID_Fundamentals\\DiscountCalculator.cs",
+              "RelativeToolTip": "DiscountCalculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T12:14:14.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderOperations.cs",
+              "DocumentMoniker": "\\\\iscsi\\profstud\\SlonovDA\\Desktop\\3kurs\\rpm\\laba2\\2_SOLID_Fundamentals\\SOLID_Fundamentals\\OrderOperations.cs",
+              "RelativeDocumentMoniker": "OrderOperations.cs",
+              "ToolTip": "\\\\iscsi\\profstud\\SlonovDA\\Desktop\\3kurs\\rpm\\laba2\\2_SOLID_Fundamentals\\SOLID_Fundamentals\\OrderOperations.cs",
+              "RelativeToolTip": "OrderOperations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T04:57:22.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderProcessor.cs",
+              "DocumentMoniker": "\\\\iscsi\\profstud\\SlonovDA\\Desktop\\3kurs\\rpm\\laba2\\2_SOLID_Fundamentals\\SOLID_Fundamentals\\OrderProcessor.cs",
+              "RelativeDocumentMoniker": "OrderProcessor.cs",
+              "ToolTip": "\\\\iscsi\\profstud\\SlonovDA\\Desktop\\3kurs\\rpm\\laba2\\2_SOLID_Fundamentals\\SOLID_Fundamentals\\OrderProcessor.cs",
+              "RelativeToolTip": "OrderProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T04:57:26.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Services.cs",
+              "DocumentMoniker": "\\\\iscsi\\profstud\\SlonovDA\\Desktop\\3kurs\\rpm\\laba2\\2_SOLID_Fundamentals\\SOLID_Fundamentals\\Services.cs",
+              "RelativeDocumentMoniker": "Services.cs",
+              "ToolTip": "\\\\iscsi\\profstud\\SlonovDA\\Desktop\\3kurs\\rpm\\laba2\\2_SOLID_Fundamentals\\SOLID_Fundamentals\\Services.cs",
+              "RelativeToolTip": "Services.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBAAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T04:57:28.322Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "\\\\iscsi\\profstud\\SlonovDA\\Desktop\\3kurs\\rpm\\laba2\\2_SOLID_Fundamentals\\Laba_2\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Laba_2\\Program.cs",
+              "ToolTip": "\\\\iscsi\\profstud\\SlonovDA\\Desktop\\3kurs\\rpm\\laba2\\2_SOLID_Fundamentals\\Laba_2\\Program.cs",
+              "RelativeToolTip": "..\\Laba_2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T04:57:41.68Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
